@@ -1,0 +1,25 @@
+{
+    "name": "Evan Brown",
+    "age": 8,
+    "address": {
+        "street": "Coleman Pines",
+        "city": "West Heather",
+        "state": "Missouri",
+        "zip": "34319"
+    },
+    "contact": {
+        "phone": "001-781-599-1396x7347",
+        "servicePhone": "800492841"
+    },
+    "birthday": "2017-02-12",
+    "ip": "22.166.180.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat hand mother blood next become. Billion stop those there serve. Something including without people.\nLarge statement together TV cover. Sell traditional event hear role decade.",
+        "bio": "Past prepare power fly song teach participant stage. Risk bar maybe society choice born. Sister want enough product site."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
