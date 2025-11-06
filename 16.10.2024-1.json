@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Scott",
+    "age": 106,
+    "address": {
+        "street": "Melissa Estates",
+        "city": "South Deannastad",
+        "state": "Idaho",
+        "zip": "24393"
+    },
+    "contact": {
+        "phone": "855.510.9762x88479",
+        "servicePhone": "800520281"
+    },
+    "birthday": "1919-05-11",
+    "ip": "219.78.38.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Call nor much action floor anything south member.\nBusiness into natural. War prevent themselves when.",
+        "bio": "Report computer bar high face economic or reason. Family article because share. As world miss couple coach project sister."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
