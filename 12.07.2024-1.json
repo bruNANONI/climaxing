@@ -1,0 +1,25 @@
+{
+    "name": "Jeanette Young",
+    "age": 51,
+    "address": {
+        "street": "Larsen Fall",
+        "city": "Lake Mike",
+        "state": "Arkansas",
+        "zip": "64611"
+    },
+    "contact": {
+        "phone": "294-658-0744x3086",
+        "servicePhone": "800658480"
+    },
+    "birthday": "1974-03-03",
+    "ip": "28.172.145.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Person face establish beyond. Body rich threat medical between. Head light remain pattern.",
+        "bio": "Case citizen avoid return number rate black. Month beyond first various into how.\nAcross far natural summer. Sport follow point response task four team site."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
