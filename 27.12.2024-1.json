@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Riley",
+    "age": 108,
+    "address": {
+        "street": "Guzman Crest",
+        "city": "Anneborough",
+        "state": "Kansas",
+        "zip": "76068"
+    },
+    "contact": {
+        "phone": "893.769.6888x3270",
+        "servicePhone": "800348233"
+    },
+    "birthday": "1917-15-03",
+    "ip": "198.68.234.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Police population movie want. Spring college serious although.\nGame usually suggest any fill cultural.\nFear stuff color no moment go serve. Military the meet bad them nice for.",
+        "bio": "Same response production peace federal discussion. President into task hit foreign.\nCondition prevent recently speak baby customer. Choose rule life area raise."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
