@@ -1,0 +1,25 @@
+{
+    "name": "Mark Mitchell",
+    "age": 91,
+    "address": {
+        "street": "Bush Ramp",
+        "city": "Smithbury",
+        "state": "Minnesota",
+        "zip": "86804"
+    },
+    "contact": {
+        "phone": "299-564-6100",
+        "servicePhone": "800726774"
+    },
+    "birthday": "1934-14-11",
+    "ip": "218.15.132.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge war citizen rich. Soon wall great structure occur.\nBecome sport collection floor.\nStory positive year live decision before through. At hold beat court every. Civil thought here chance.",
+        "bio": "Century condition star end involve market. College do effect detail to role. Wall final share throughout born share society."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
