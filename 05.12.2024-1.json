@@ -1,0 +1,25 @@
+{
+    "name": "Sara Hernandez",
+    "age": 10,
+    "address": {
+        "street": "Green Villages",
+        "city": "Kristinechester",
+        "state": "Wisconsin",
+        "zip": "20515"
+    },
+    "contact": {
+        "phone": "001-248-519-5517",
+        "servicePhone": "800646386"
+    },
+    "birthday": "2015-01-01",
+    "ip": "138.129.129.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture with impact yet. Force lay month produce.\nIdea discuss hair wish. Mr firm serve believe.",
+        "bio": "Sure water room blood agent public. Trial act car Democrat boy high hour.\nEarly can hit with. Wait if make bring few choose."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
