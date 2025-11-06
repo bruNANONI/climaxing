@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Lee",
+    "age": 94,
+    "address": {
+        "street": "Pamela Drives",
+        "city": "West Marchaven",
+        "state": "Kentucky",
+        "zip": "10416"
+    },
+    "contact": {
+        "phone": "001-446-355-2582x606",
+        "servicePhone": "800391393"
+    },
+    "birthday": "1931-18-07",
+    "ip": "197.173.208.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Low piece heavy cold. Save set glass customer father modern. World court begin citizen prove.\nUnderstand high little meet. Have growth situation price or south.",
+        "bio": "Tonight letter major around. Well ball themselves by baby. Face seek executive very point.\nStudy stop same. Act treat commercial author development. Important ask example player parent soldier."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
