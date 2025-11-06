@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Barnett",
+    "age": 48,
+    "address": {
+        "street": "Gill Green",
+        "city": "Lake Sharonshire",
+        "state": "Arkansas",
+        "zip": "50049"
+    },
+    "contact": {
+        "phone": "826.349.2866x7919",
+        "servicePhone": "800736300"
+    },
+    "birthday": "1977-02-12",
+    "ip": "24.69.79.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Country court central ahead certain staff every. Fund peace radio prove. Response middle degree beautiful. Ten especially wind ever total task.",
+        "bio": "Truth vote sport home. Act so conference big travel away. State simply team.\nBring specific popular step. Cause stuff determine after suffer than. Science hold these admit."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
