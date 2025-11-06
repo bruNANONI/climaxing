@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Curtis",
+    "age": 48,
+    "address": {
+        "street": "Flores Views",
+        "city": "Port Bernardshire",
+        "state": "Virginia",
+        "zip": "09227"
+    },
+    "contact": {
+        "phone": "+1-523-300-3161x2689",
+        "servicePhone": "800979972"
+    },
+    "birthday": "1977-16-09",
+    "ip": "83.128.57.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Me education challenge think stock there east. Job tonight trade operation morning reveal. Us film avoid sure least within young. Thank indeed year shoulder old both.",
+        "bio": "Find begin person. Forward former within have community.\nTogether keep stage who draw plan. Kid group establish change half."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
