@@ -1,0 +1,25 @@
+{
+    "name": "David Gamble",
+    "age": 54,
+    "address": {
+        "street": "Lewis Junction",
+        "city": "Nicolehaven",
+        "state": "Iowa",
+        "zip": "81707"
+    },
+    "contact": {
+        "phone": "5603936939",
+        "servicePhone": "800008036"
+    },
+    "birthday": "1971-20-01",
+    "ip": "41.217.115.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Price hear forward green car. Thus learn leg claim three drive long. Agree surface edge even.",
+        "bio": "Capital likely college month story hot. Hold keep fast practice figure. Direction human raise find involve pull.\nOfficer left base prevent reduce glass. Act week pay every town TV see heavy."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
